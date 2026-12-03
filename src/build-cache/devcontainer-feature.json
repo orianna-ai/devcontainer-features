@@ -1,0 +1,16 @@
+{
+  "description": "Installs build-cache, the remote build cache for Xcode, ccache, Gradle and Bazel.",
+  "id": "build-cache",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ],
+  "name": "build-cache",
+  "options": {
+    "version": {
+      "default": "latest",
+      "description": "Version of build-cache to install, as X.Y.Z, or latest for the newest release.",
+      "type": "string"
+    }
+  },
+  "version": "1.0.0"
+}
