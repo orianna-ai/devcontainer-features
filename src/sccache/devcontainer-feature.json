@@ -1,0 +1,16 @@
+{
+  "description": "Installs sccache, the compiler cache for Rust, C and C++, from its upstream release.",
+  "id": "sccache",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ],
+  "name": "sccache",
+  "options": {
+    "version": {
+      "default": "latest",
+      "description": "Version of sccache to install, as X.Y.Z, or latest for the newest release.",
+      "type": "string"
+    }
+  },
+  "version": "1.0.0"
+}
