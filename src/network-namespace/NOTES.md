@@ -17,6 +17,10 @@ Creating a namespace needs two things a default container doesn't allow, so the 
 - `seccomp=unconfined` and `apparmor=unconfined`, so a user without root can create the user and
   network namespaces. Docker's default seccomp profile refuses that.
 
+On a host that restricts unprivileged user namespaces with AppArmor, as Ubuntu does from 23.10,
+the host needs `sysctl -w kernel.apparmor_restrict_unprivileged_userns=0` too: a container can't
+change that itself.
+
 Both weaken how well the container is isolated from its host, so think twice before adding the
 feature to a container that runs code you don't trust.
 
