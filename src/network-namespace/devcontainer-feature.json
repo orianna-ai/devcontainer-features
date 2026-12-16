@@ -1,0 +1,27 @@
+{
+  "description": "Installs network-namespace, rootless network namespaces with dynamic routes, and lets the container's users create them.",
+  "id": "network-namespace",
+  "installsAfter": [
+    "ghcr.io/devcontainers/features/common-utils"
+  ],
+  "mounts": [
+    {
+      "source": "/dev/net/tun",
+      "target": "/dev/net/tun",
+      "type": "bind"
+    }
+  ],
+  "name": "network-namespace",
+  "options": {
+    "version": {
+      "default": "latest",
+      "description": "Version of network-namespace to install, as X.Y.Z, or latest for the newest release.",
+      "type": "string"
+    }
+  },
+  "securityOpt": [
+    "seccomp=unconfined",
+    "apparmor=unconfined"
+  ],
+  "version": "1.0.0"
+}
