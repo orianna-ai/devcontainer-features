@@ -39,10 +39,6 @@ jobs:
       - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1
         with:
           python-version: 3.11
-      - run: |
-          sudo curl -fsSL -o /usr/local/bin/opengrep https://github.com/opengrep/opengrep/releases/download/v2.2.0/opengrep_linux_x86
-          echo "c5c4eaa125fb86348107e90faedee4fb8dfcd69b02eede3d035a7dd798e73a74  /usr/local/bin/opengrep" | sha256sum -c -
-          sudo chmod +x /usr/local/bin/opengrep
       - uses: pre-commit/action@2c7b3805fd2a0fd8c1884dcaebf91fc102a13ecd
         env:
           SKIP: no-commit-to-branch
